@@ -1,1 +1,1 @@
-footer
+online manual under construction (C) by Gwennyphar
